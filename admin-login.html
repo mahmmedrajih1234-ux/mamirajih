@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="/assets/logo/mami-hotel-logo.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Room Admin Login | mami Hotel</title>
+    <meta
+      name="description"
+      content="Sign in to the protected mami Hotel Room Admin dashboard with Supabase email and password authentication."
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <!-- REPLACE: For the current static site, paste your Supabase URL and anon key here. For Vite, use .env instead. -->
+    <script>
+  window.mami_SUPABASE_CONFIG = {
+    url: "https://wqbmsgjsvmcbichfrcol.supabase.co",
+    anonKey: "sb_publishable_oXHXPzolEirs-kBWuh00gg_147rw_QK"
+  };
+</script>
+    <script type="module" src="./src/admin-login.js?v=20260818-room-workflow-v2"></script>
+  </head>
+  <body class="admin-page">
+    <a class="skip-link" href="#admin-login-main">Skip to admin login</a>
+    <div id="admin-login-app"></div>
+  </body>
+</html>
